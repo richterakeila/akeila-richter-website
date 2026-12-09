@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -6,7 +6,7 @@
 <title>Akeila Richter</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -52,7 +52,7 @@
   }
 
   .nav-logo {
-    font-family: 'Cormorant Garant', serif;
+    font-family: 'Cormorant Garamond', serif;
     font-size: 1.35rem;
     font-weight: 400;
     color: var(--champagne);
@@ -109,7 +109,7 @@
     content: '';
     position: absolute;
     top: 0; right: 0;
-    width: 55%;
+    width: 50%;
     height: 100%;
     background: linear-gradient(135deg, rgba(0,201,177,0.06) 0%, transparent 60%);
     pointer-events: none;
@@ -143,14 +143,14 @@
 
   .hero-eyebrow::before {
     content: '';
-    display: block;
+    display: none;
     width: 32px;
     height: 1px;
     background: var(--teal);
   }
 
   .hero-name {
-    font-family: 'Cormorant Garant', serif;
+    font-family: 'Cormorant Garamond', serif;
     font-size: clamp(3.5rem, 6vw, 5.5rem);
     font-weight: 300;
     line-height: 1.05;
@@ -165,7 +165,7 @@
   }
 
   .hero-title {
-    font-family: 'Cormorant Garant', serif;
+    font-family: 'Cormorant Garamond', serif;
     font-size: clamp(1.1rem, 2vw, 1.5rem);
     font-weight: 400;
     color: rgba(232,213,176,0.6);
@@ -272,7 +272,7 @@
   }
 
   .portrait-initials {
-    font-family: 'Cormorant Garant', serif;
+    font-family: 'Cormorant Garamond', serif;
     font-size: 5rem;
     font-weight: 300;
     color: var(--champagne);
@@ -357,7 +357,7 @@
   }
 
   .section-heading {
-    font-family: 'Cormorant Garant', serif;
+    font-family: 'Cormorant Garamond', serif;
     font-size: clamp(2rem, 4vw, 3rem);
     font-weight: 300;
     line-height: 1.15;
@@ -406,7 +406,7 @@
   }
 
   .stat-number {
-    font-family: 'Cormorant Garant', serif;
+    font-family: 'Cormorant Garamond', serif;
     font-size: 2.5rem;
     font-weight: 500;
     color: var(--navy);
@@ -500,7 +500,7 @@
   }
 
   .pivot-card-title {
-    font-family: 'Cormorant Garant', serif;
+    font-family: 'Cormorant Garamond', serif;
     font-size: 1.35rem;
     font-weight: 400;
     color: var(--champagne);
@@ -599,7 +599,7 @@
   }
 
   .quote-text {
-    font-family: 'Cormorant Garant', serif;
+    font-family: 'Cormorant Garamond', serif;
     font-size: 1.15rem;
     font-style: italic;
     color: var(--navy);
@@ -630,7 +630,7 @@
   }
 
   .founding-year {
-    font-family: 'Cormorant Garant', serif;
+    font-family: 'Cormorant Garamond', serif;
     font-size: 2.5rem;
     font-weight: 300;
     color: var(--teal-muted);
@@ -666,7 +666,7 @@
     position: absolute;
     bottom: -1rem;
     right: 1.5rem;
-    font-family: 'Cormorant Garant', serif;
+    font-family: 'Cormorant Garamond', serif;
     font-size: 6rem;
     font-weight: 700;
     color: rgba(255,255,255,0.03);
@@ -684,7 +684,7 @@
   }
 
   .events-card-quote {
-    font-family: 'Cormorant Garant', serif;
+    font-family: 'Cormorant Garamond', serif;
     font-size: 1.5rem;
     font-weight: 300;
     font-style: italic;
@@ -768,7 +768,7 @@
   }
 
   .philosophy-heading {
-    font-family: 'Cormorant Garant', serif;
+    font-family: 'Cormorant Garamond', serif;
     font-size: 1.15rem;
     font-weight: 400;
     color: var(--navy);
@@ -1036,7 +1036,7 @@
   }
 
   .footer-logo {
-    font-family: 'Cormorant Garant', serif;
+    font-family: 'Cormorant Garamond', serif;
     font-size: 1.1rem;
     font-weight: 400;
     color: var(--champagne);
@@ -1048,27 +1048,50 @@
     color: rgba(255,255,255,0.25);
   }
 
+  .process-quote { white-space: nowrap; }
+
+  @media (max-width: 1200px) {
+    .process-quote { white-space: normal; text-wrap: balance; }
+  }
+
+/* ── BIO POP UP ── */
+#bioModal {
+  border: 0;
+  border-radius: 4px;
+  background: var(--cream);
+  width: calc(100% - 2rem);
+  max-width: 1000px;
+  max-height: 90vh;
+  margin: auto;
+  padding: 0;
+  overflow-y: auto;
+}
+#bioModal::backdrop { background: rgba(13,27,42,0.75); }
+.bio-modal-inner { padding: 3rem 2.5rem; }
+.bio-close {
+  position: sticky;
+  top: 0;
+  float: right;
+  margin: 0.5rem 0.75rem 0 0;
+  width: 40px;
+  height: 40px;
+  background: var(--cream);
+  border: 0;
+  border-radius: 50%;
+  font-size: 1.75rem;
+  line-height: 1;
+  color: var(--navy);
+  cursor: pointer;
+  z-index: 2;
+}
+.bio-close:hover { color: var(--teal-muted); }
+@media (max-width: 900px) { .bio-modal-inner { padding: 2.5rem 1.25rem; } }
   /* ── RESPONSIVE ── */
-  .mobile-nav-link {
-    font-family: 'Cormorant Garant', serif;
-    font-size: 2rem;
-    font-weight: 300;
-    color: #fff;
-    text-decoration: none;
-    letter-spacing: 0.05em;
-    transition: color 0.2s;
-  }
-  .mobile-nav-link:hover { color: var(--teal); }
-
-  @media (max-width: 900px) {
-    #mobileMenuBtn { display: block !important; }
-  }
-
-@media (max-width: 900px) {
-  .hero::before { display: none; }
-  .hero-line { display: none; }
+@media (max-width: 900px) { .hero::before { display: none; }
+.hero-line { display: none; }
   nav { padding: 0 1.5rem; }
   .nav-links { display: none; }
+
 
   .hero {
     grid-template-columns: 1fr;
@@ -1083,15 +1106,31 @@
     align-items: center;
   }
 
-  .hero-eyebrow { justify-content: center; }
+  .hero-eyebrow {
+    justify-content: center;
+  }
+
   .hero-eyebrow::before { display: none; }
+
   .hero-descriptor { max-width: 100%; }
-  .hero-actions { justify-content: center; flex-wrap: wrap; }
-  .hero-visual { display: flex; justify-content: center; margin-top: 2.5rem; }
-  .hero-portrait-frame { width: 260px; height: 320px; }
+
+  .hero-actions {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .hero-visual {
+    display: flex;
+    justify-content: center;
+    margin-top: 2.5rem;
+  }
+
+  .hero-portrait-frame {
+    width: 260px;
+    height: 320px;
+  }
+
   .hero-tag { display: none; }
-  .hero-name { font-size: 3rem; }
-  .section-heading { font-size: 1.75rem; }
 
   .section-inner { padding: 3rem 1.5rem; }
 
@@ -1102,80 +1141,74 @@
   .contact-layout { grid-template-columns: 1fr; gap: 2rem; }
 
   .about-stats { grid-template-columns: 1fr 1fr; }
+
   .pivot-cards { grid-template-columns: 1fr; }
+
   .events-card { margin-top: 0; }
+
+  .hero-name { font-size: 3rem; }
+
+  .section-heading { font-size: 1.75rem; }
+
   footer { flex-direction: column; gap: 0.75rem; text-align: center; padding: 1.5rem; }
+
   .form-row { grid-template-columns: 1fr; }
+
   .kr-gallery { grid-template-columns: 1fr; }
   .kr-thumbs { grid-template-columns: repeat(4, 1fr); }
+
   .contact-layout { grid-template-columns: 1fr; }
-
-  /* Fix all inline grids — convert to single column */
-  [style*="grid-template-columns: 1fr 1fr"],
-  [style*="grid-template-columns: 1fr 1.6fr"],
-  [style*="grid-template-columns: 1fr 1.3fr"],
-  [style*="grid-template-columns: 1fr 2fr"],
-  [style*="grid-template-columns: 1fr auto"],
-  [style*="grid-template-columns: 1.1fr 1fr"],
-  [style*="grid-template-columns: 1fr 1fr 1fr"],
-  [style*="grid-template-columns: repeat(3, 1fr)"] {
-    grid-template-columns: 1fr !important;
-    gap: 1.5rem !important;
-  }
-
-  /* Fix three-cell methodology grid to stack */
-  [style*="grid-template-columns: 1fr 1fr 1fr"] {
-    grid-template-columns: 1fr !important;
-  }
-
-  /* Section nav prev/next */
-  .section-nav { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
-
-  /* Consulting CTA at bottom of contact */
-  [style*="grid-template-columns: 1fr auto"] {
-    grid-template-columns: 1fr !important;
-  }
-
-  /* Gallery */
-  .kr-gallery { grid-template-columns: 1fr !important; }
-  .kr-thumbs { grid-template-columns: repeat(4, 1fr) !important; }
-
-  /* Building section framed box — remove gap issue */
-  #building .section-inner [style*="gap: 4rem"] {
-    gap: 2rem !important;
-  }
-
-  /* Family photo — reduce width on mobile */
-  [style*="width: 70%"] { width: 100% !important; }
-
-  /* Photo heights on mobile */
-  [style*="height: 250px"] { height: 200px !important; }
-  [style*="height: 160px"] { height: 140px !important; }
 }
 
 @media (max-width: 480px) {
   .hero-name { font-size: 2.5rem; }
-  .hero-portrait-frame { width: 200px; height: 250px; }
+  .panel-form-row { grid-template-columns: 1fr !important; }
+
+  .hero-portrait-frame {
+    width: 200px;
+    height: 250px;
+  }
+
   .about-stats { grid-template-columns: 1fr; }
+
   .pivot-card { padding: 1.5rem; }
+
   .section-inner { padding: 2.5rem 1rem; }
+
   .nav-cta { font-size: 0.7rem; padding: 0.4rem 0.9rem; }
+
   .hero-actions { flex-direction: column; align-items: center; }
+
   .btn-primary, .btn-ghost { width: 100%; text-align: center; }
-  .kr-thumbs { grid-template-columns: repeat(2, 1fr) !important; }
+
+  .kr-thumbs { grid-template-columns: repeat(2, 1fr); }
+
   .client-badges { gap: 0.4rem; }
+
   .client-badge { font-size: 0.72rem; }
+}
 
-  /* Tighten section padding on small screens */
-  .section-inner { padding: 2rem 1rem !important; }
 
-  /* Reduce heading sizes further */
-  .section-heading { font-size: 1.5rem !important; }
-  h3[style*="font-size: 1.5rem"] { font-size: 1.2rem !important; }
-
-  /* Hide placeholder nav items on small screens */
-  .nav-links li:nth-child(4),
-  .nav-links li:nth-child(5) { display: none; }
+/* ── MOBILE FIXES ──
+   Inline-style grids ignore class media queries, so attribute selectors with !important collapse them on phones. */
+.mobile-menu-btn { display: none; background: none; border: 0; cursor: pointer; padding: 0.5rem; }
+.mobile-menu-btn span { display: block; width: 22px; height: 2px; background: #fff; margin: 5px 0; }
+.mobile-menu { display: none; position: fixed; inset: 0; background: var(--navy); z-index: 200; flex-direction: column; align-items: center; justify-content: center; gap: 2rem; }
+.mobile-menu.open { display: flex; }
+.mobile-nav-link { color: #fff; font-size: 1.5rem; text-decoration: none; font-family: 'Cormorant Garamond', serif; }
+@media (max-width: 900px) {
+  .mobile-menu-btn { display: block; }
+  [style*="grid-template-columns: 1fr 1fr"], [style*="grid-template-columns: 1fr 2fr"], [style*="grid-template-columns: 1fr auto"] { grid-template-columns: 1fr !important; }
+  [style*="width: 50%"], [style*="width: 70%"] { width: 100% !important; }
+  .section-nav { flex-wrap: wrap; gap: 0.75rem; }
+  img { max-width: 100%; }
+  body { overflow-x: hidden; }
+  input, select, textarea { font-size: 16px !important; }
+  [style*="min-height: 120px"] { min-height: 220px !important; }
+}
+@media (max-width: 480px) {
+  .nav-cta { display: none; }
+  .process-quote { font-size: 0.95rem !important; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1186,49 +1219,45 @@
 </head>
 <body>
 
-<!-- NAV -->
+<!-- NAV: Building | Services | My Story | Join the Panel | Connect With Me (Contact) -->
 <nav aria-label="Main navigation">
   <a href="#" class="nav-logo">Akeila Richter</a>
   <ul class="nav-links">
     <li><a href="#building">Building</a></li>
+    <li><a href="#services">Services</a></li>
     <li><a href="#about">My Story</a></li>
-    <li><a href="#events">Gatherings</a></li>
-    <li><a href="#" style="opacity: 0.4; cursor: default; pointer-events: none;">Huddle</a></li>
+    <li><a href="#events">Join the Panel</a></li>
   </ul>
-  <div style="display: flex; align-items: center; gap: 1rem;">
-    <a href="#contact" class="nav-cta">Connect</a>
-    <button id="mobileMenuBtn" aria-label="Open menu" style="display: none; background: none; border: none; cursor: pointer; padding: 0.25rem; color: var(--champagne);">
-      <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect y="3" width="22" height="1.5" rx="1" fill="currentColor"/>
-        <rect y="10" width="22" height="1.5" rx="1" fill="currentColor"/>
-        <rect y="17" width="22" height="1.5" rx="1" fill="currentColor"/>
-      </svg>
-    </button>
-  </div>
+  <a href="#contact" class="nav-cta">Connect With Me</a>
+  <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" onclick="document.getElementById('mobileMenu').classList.add('open')"><span></span><span></span><span></span></button>
 </nav>
 
-<!-- Mobile menu overlay -->
-<div id="mobileMenu" style="display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(13,27,42,0.98); z-index: 200; flex-direction: column; align-items: center; justify-content: center; gap: 2.5rem;">
-  <button id="mobileMenuClose" aria-label="Close menu" style="position: absolute; top: 1.5rem; right: 1.5rem; background: none; border: none; cursor: pointer; color: var(--champagne); font-size: 1.5rem;">✕</button>
-  <a href="#building" class="mobile-nav-link" onclick="closeMobileMenu()">Building</a>
-  <a href="#about" class="mobile-nav-link" onclick="closeMobileMenu()">My Story</a>
-  <a href="#events" class="mobile-nav-link" onclick="closeMobileMenu()">Gatherings</a>
-  <a href="#contact" class="mobile-nav-link" onclick="closeMobileMenu()">Connect</a>
-  <a href="#" class="mobile-nav-link" style="opacity: 0.3; pointer-events: none;">Huddle</a>
+<!-- MOBILE MENU: mirrors the main nav on small screens -->
+<div class="mobile-menu" id="mobileMenu">
+  <a class="mobile-nav-link" href="#building" onclick="closeMobileMenu()">Building</a>
+  <a class="mobile-nav-link" href="#services" onclick="closeMobileMenu()">Services</a>
+  <a class="mobile-nav-link" href="#about" onclick="closeMobileMenu()">My Story</a>
+  <a class="mobile-nav-link" href="#events" onclick="closeMobileMenu()">Join the Panel</a>
+  <a class="mobile-nav-link" href="#contact" onclick="closeMobileMenu()">Contact</a>
 </div>
 
-<!-- HERO -->
+<!-- HERO: buttons link to Building and My Story -->
 <section class="hero" aria-label="Introduction">
   <div class="hero-line" aria-hidden="true"></div>
   <div class="hero-content">
-    <p class="hero-eyebrow">Engineer · Health Tech Founder · Entrepreneur</p>
+       <p class="hero-eyebrow">Engineer · Women's Health UX Researcher · Founder</p>
     <h1 class="hero-name">Akeila Richter</h1>
-    <p class="hero-title">Technology Founder &amp; CTO</p>
+
     <p class="hero-descriptor">
-      I build solutions to help women improve their health decisions. After 20 years advising leaders, engineering systems, and building communities, I now focus on helping women and their families understand their health information and make confident choices.
+<br>
+I help advance health technology so underserved women can better understand their personal health information and feel confident and knowledgeable when making choices that support their wellbeing. <br>
+<br>
+I’m building a research community from the ground up by partnering with everyday users and forward thinking health strategists to make sure our perspectives shape the future of personal digital health.<br>
+<br>
+This ongoing work is part of Huddle, an emerging R&D studio that aims to advance wearable tech tools' utility for the modern era of women’s health.
     </p>
     <div class="hero-actions">
-      <a href="#building" class="btn-primary">Building</a>
+      <a href="#building" class="btn-primary">What I'm Building</a>
       <a href="#about" class="btn-ghost">My Story</a>
     </div>
   </div>
@@ -1236,32 +1265,30 @@
     <div class="hero-portrait-frame">
       <div class="hero-portrait-bg"></div>
       <div class="hero-portrait-inner">
-        <img src="akeila-hero.jpg" alt="Akeila S. Richter" style="width: 100%; height: 100%; object-fit: cover; object-position: top;">
+        <img src="akeila-hero.jpg" alt="Akeila Richter" style="width: 100%; height: 100%; object-fit: cover; object-position: top;">
       </div>
-  </div>
- </div>
+    </div>
   </div>
 </section>
 
-<!-- WHAT I'M BUILDING / PIVOT -->
+<!-- SECTION 1: BUILDING (#building), Huddle and numbered timeline -->
 <section class="pivot" id="building" aria-label="What I'm building">
   <div class="section-inner" style="padding-bottom: 3rem;">
     <p class="section-label">Building</p>
-    <h2 class="section-heading">I'm building at the edge of<br><em>health & human decision-making</em><br>for millennial families</h2>
+    <h2 class="section-heading">I'm building at the edge of<br><em>health & decision-making</em><br>for underserved women</h2>
 
     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; margin-top: 2rem;">
 
       <!-- Left: Huddle line, headshot, intro -->
       <div>
         <div style="display: flex; align-items: center; gap: 1.25rem; margin-bottom: 2rem;">
-          <p style="font-family: 'Cormorant Garant', serif; font-size: 1.15rem; color: var(--teal-muted); letter-spacing: 0.08em; font-style: italic; margin: 0;">Founder & CTO, Huddle</p>
+          <p style="font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; color: var(--teal-muted); letter-spacing: 0.08em; font-style: italic; margin: 0;">Founder & CXO, Huddle</p>
           <img src="akeila-headshot.png" alt="Akeila Richter" style="width: 52px; height: 52px; border-radius: 50%; object-fit: cover; object-position: top; display: block; flex-shrink: 0;">
         </div>
 
         <p class="pivot-intro" style="margin-bottom: 0;">
-          More health information is being captured than ever. Yet people, especially <strong>millennial women</strong>, can't determine their own health in ways that change how they live. This gap is an <strong>interpretation problem</strong> caused by poor access and design, and it's costing people their agency. The data exists, and there is plenty of content. <br>
-<br>
-I'm building the bridge to make our data and health work for us.
+          More health information is being captured than ever. Yet women, especially  <strong>millennials</strong>, can't determine their own health in ways that change how they live. This gap is an <strong>interpretation problem</strong> caused by poor design, and it's costing women their agency. <br>
+<br>I'm building the bridge to make it work for us.
         </p>
       </div>
 
@@ -1276,7 +1303,7 @@ I'm building the bridge to make our data and health work for us.
             </div>
             <div style="padding-top: 0.4rem;">
               <div style="font-size: 0.9rem; font-weight: 500; color: var(--navy); margin-bottom: 0.4rem;">The Problem We Live In</div>
-              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.75;">Critical health information is locked inside clinical systems and isn't reaching us in ways we can use it.</p>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.75;">Critical health information is locked inside technical systems and isn't reaching us in ways we can use it.</p>
             </div>
           </div>
 
@@ -1287,7 +1314,7 @@ I'm building the bridge to make our data and health work for us.
             </div>
             <div style="padding-top: 0.4rem;">
               <div style="font-size: 0.9rem; font-weight: 500; color: var(--navy); margin-bottom: 0.4rem;">The Gap I'm Closing</div>
-              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.75;">Electronic health records and wellness tools exist in separate worlds. Neither solution speaks the language of the woman in the middle. She deserves both.</p>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.75;">Wellness tools, health information, and meaning exist in separate worlds. No solution speaks to the underserved woman at their intersection. She deserves better.</p>
             </div>
           </div>
 
@@ -1305,51 +1332,62 @@ I'm building the bridge to make our data and health work for us.
       </div>
 
     </div>
+    <!-- SECTION NAV: Building, next is Services -->
     <div class="section-nav" style="border-top: none; padding-top: 1.5rem;">
       <span></span>
+      <a href="#services" class="section-nav-link light">Services &nbsp;→</a>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 2: SERVICES (#services), placeholder, content to be added -->
+<section id="services" aria-label="Services" style="background: #fff;">
+  <div class="section-inner" style="padding-bottom: 3rem;">
+    <p class="section-label">Services</p>
+    <h2 class="section-heading">Services</h2>
+
+    <!-- Services content goes here -->
+    <p style="color: var(--text-secondary); line-height: 1.85;">Content coming soon.</p>
+
+    <!-- SECTION NAV: Services, previous is Building, next is My Story -->
+    <div class="section-nav">
+      <a href="#building" class="section-nav-link light">← &nbsp;Building</a>
       <a href="#about" class="section-nav-link light">My Story &nbsp;→</a>
     </div>
   </div>
 </section>
 
-<!-- MY STORY -->
+<!-- SECTION 3: MY STORY (#about), bio, family photo, affiliations, professional bio -->
 <section class="about" id="about" aria-label="My Story">
   <div class="section-inner" style="padding-top: 3rem;">
     <p class="section-label">My Story</p>
-    <h2 class="section-heading">Rooted in Chicago.<br>Raised by <em>the world.</em></h2>
+    <h2 class="section-heading">Born in Chicago. Rooted in Service.<br>Raised by <em>the world.</em></h2>
 
-    <!-- Row 1: Bio and Affiliations two columns -->
     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; margin-top: 2.5rem; align-items: start;">
 
-      <!-- Left: bio -->
+      <!-- Left: bio + professional background with photos alongside text -->
       <div>
-        <p style="font-size: 0.68rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--slate); margin-bottom: 0.75rem;">Bio</p>
-        <p style="color: var(--text-secondary); line-height: 1.85; margin-bottom: 1.25rem;">I'm a professional engineer, researcher, technical writer, and entrepreneur from the Midwest, raised as a military brat. Today, I live in Washington, DC, with my husband and daughter, where I serve as Founder and CTO of Huddle's health technology R&D studio.</p>
+        <p style="font-size: 0.68rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--slate); margin-bottom: 0.75rem;">About</p>
+        <p style="color: var(--text-secondary); line-height: 1.85; margin-bottom: 1.25rem;">I am an engineer and entrepreneur from the Midwest, raised as an Army brat. <br>Today, I serve as Founder and CXO of Huddle in Washington, DC, where I live with my husband and daughter.</p>
 
-        <div style="width: 70%; border-radius: 2px; overflow: hidden; margin-bottom: 1.25rem;">
-          <img src="family.jpeg" alt="Akeila Richter family" style="width: 100%; height: auto; display: block; mix-blend-mode: multiply;">
-        </div>
+<div style="width: 85%; border-radius: 2px; overflow: hidden;">
+  <img src="family.jpeg" alt="Akeila Richter family" style="width: 85%; max height: 100px; display: block; mix-blend-mode: multiply;">
+</div>
+
       </div>
 
-      <!-- Right: affiliations + beyond the work + get in touch -->
+      <!-- Right: board and community service + beyond the work + get in touch -->
       <div>
-        <p style="font-size: 0.68rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--slate); margin-bottom: 0.75rem;">Affiliations</p>
+        <p style="font-size: 0.68rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--slate); margin-bottom: 0.75rem;">Board and Community Service</p>
         <div class="affiliations" role="list" style="margin-bottom: 2rem;">
-          <div class="affiliation-item" role="listitem">
+<div class="affiliation-item" role="listitem">
             <div>
-              <div class="aff-org">Dress for Success Baltimore</div>
-              <div class="aff-role">Board of Directors · Chair of the Board</div>
+              <div class="aff-org">National Museum of Women in the Arts</div>
+              <div class="aff-role">Member</div>
             </div>
-            <div class="aff-years">2011–2013</div>
+            <div class="aff-years">2023–Present</div>
           </div>
-          <div class="affiliation-item" role="listitem">
-            <div>
-              <div class="aff-org">Hemophilia Federation of America</div>
-              <div class="aff-role">Nonprofit Client</div>
-            </div>
-            <div class="aff-years">2010–2019</div>
-          </div>
-          <div class="affiliation-item" role="listitem">
+ <div class="affiliation-item" role="listitem">
             <div>
               <div class="aff-org">Pan African American Film Festival</div>
               <div class="aff-role">Volunteer</div>
@@ -1358,183 +1396,245 @@ I'm building the bridge to make our data and health work for us.
           </div>
           <div class="affiliation-item" role="listitem">
             <div>
-              <div class="aff-org">National Museum of Women in the Arts</div>
-              <div class="aff-role">Member</div>
+              <div class="aff-org">Dress for Success Baltimore</div>
+              <div class="aff-role">Board of Directors · Chair of the Board</div>
             </div>
-            <div class="aff-years">2023–Present</div>
+            <div class="aff-years">2011–2013</div>
           </div>
         </div>
 
         <p style="font-size: 0.68rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--slate); margin-bottom: 0.75rem;">Beyond the work</p>
         <div class="interest-tags" style="margin-bottom: 2rem;">
-          <span class="tag">Travel</span>
           <span class="tag">Hiking</span>
           <span class="tag">Theater & Arts</span>
-          <span class="tag">Coffee & Tea</span>
-          <span class="tag">Beach</span>
+          <span class="tag">Coffee</span>
           <span class="tag">Family</span>
-          <span class="tag">Collaboration</span>
+ 	  <span class="tag">Golf</span>
         </div>
-
-        <a href="#contact" class="btn-primary" style="display: inline-block; background: var(--teal); color: var(--navy);">Get in Touch</a>
+	<div style="margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border);">
+  <p style="font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-style: italic; color: var(--navy); line-height: 1.5; margin-bottom: 1rem;">I bring 20 years of working with national government leaders as a systems engineer to Huddle.</p>
+  <button type="button" onclick="openBio()" style="display: inline-flex; align-items: center; gap: 0.5rem; font-family: 'Inter', sans-serif; font-size: 0.82rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--teal-muted); background: none; border: 0; border-bottom: 1px solid rgba(0,168,150,0.4); padding: 0 0 0.2rem; cursor: pointer;">Read Extended Bio &#8599;</button>
+</div>
       </div>
+
     </div>
 
-    <!-- Row 2: Professional Background full-width two-column grid -->
-    <div style="margin-top: 3rem; padding-top: 2.5rem; border-top: 1px solid var(--border);">
-      <p style="font-size: 0.68rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--slate); margin-bottom: 0.5rem;">Professional Background</p>
-      <h3 style="font-family: 'Cormorant Garant', serif; font-size: 1.5rem; font-weight: 300; color: var(--navy); line-height: 1.2; margin-bottom: 1.5rem;">Trusted at the highest levels of<br>national <em style="color: var(--teal-muted); font-style: italic;">leadership</em></h3>
+        <!-- PROFESSIONAL BIO POP UP: opened by Read Full Bio -->
+    <dialog id="bioModal" aria-label="Professional Bio">
+      <button type="button" class="bio-close" onclick="closeBio()" aria-label="Close">&times;</button>
+      <div class="bio-modal-inner">
 
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start;">
+        <!-- PASTE THE CUT PROFESSIONAL BIO BLOCK HERE -->
 
-  <!-- Column 1: paragraph, orgs, citation, tagline -->
-  <div>
-    <p style="color: var(--text-secondary); line-height: 1.85; margin-bottom: 1.5rem;">For over 20 years, my analytical and technical work has helped national and industry leaders navigate critical defense, business, and performance decisions. As a published author and engineer, I have advised on national infrastructure, led technology transformation initiatives, and built a track record of solving nuanced problems with accuracy.</p>
-  <br>
-    <p class="clients-heading" style="margin-bottom: 0.85rem;">Organizations served</p>
-    <p style="font-size: 0.85rem; font-weight: 500; color: var(--text-primary); line-height: 2; margin-bottom: 1.5rem;">
-      United States Government
-      <span style="color: var(--teal); margin: 0 0.3rem;">·</span>
-      United States Military
-      <span style="color: var(--teal); margin: 0 0.3rem;">·</span>
-      Department of Homeland Security
-      <span style="color: var(--teal); margin: 0 0.3rem;">·</span>
-      Department of Justice
-      <span style="color: var(--teal); margin: 0 0.3rem;">·</span>
-      FBI
-      <span style="color: var(--teal); margin: 0 0.3rem;">·</span>
-      NASA
-      <span style="color: var(--teal); margin: 0 0.3rem;">·</span>
-      Boeing
-    </p>
- <div id="citationBlock" style="padding: 0.75rem 1rem; background: var(--champagne-light); border-left: 3px solid var(--teal); border-radius: 0 2px 2px 0; margin-bottom: 1.5rem;">
-      <p style="font-size: 0.65rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--teal); margin-bottom: 0.25rem;">Authored Research</p>
+   <!-- PROFESSIONAL BIO: full width band, three short columns instead of one long column -->
+    <div>
+      <p style="font-size: 0.68rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--slate); margin-bottom: 0.5rem;">Professional Bio</p>
+      <h3 style="font-family: 'Cormorant Garamond', serif; font-size: 1.75rem; font-weight: 300; color: var(--navy); line-height: 1.2; margin-bottom: 2rem;">Trusted at the highest levels of <em style="color: var(--teal-muted); font-style: italic;">leadership</em></h3>
+
+      <!-- Three short pillars -->
+      <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2rem; margin-bottom: 2rem;">
+        <div style="border-top: 2px solid var(--teal-muted); padding-top: 1rem;">
+          <p style="font-size: 0.68rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--teal-muted); margin-bottom: 0.5rem;">Engineer</p>
+          <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.75;">For over 20 years, my analytical and technical work has helped national government leaders navigate significant defense decisions. I have advised on infrastructure, driven digital transformation, and led teams grounded in precision and accountability.</p>
+        </div>
+        <div style="border-top: 2px solid var(--teal-muted); padding-top: 1rem;">
+          <p style="font-size: 0.68rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--teal-muted); margin-bottom: 0.5rem;">Founder</p>
+          <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.75;">Now I apply my systems engineering discipline to guide Huddle, a health technology R&D studio improving women's health.</p>
+        </div>
+        <div style="border-top: 2px solid var(--teal-muted); padding-top: 1rem;">
+          <p style="font-size: 0.68rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--teal-muted); margin-bottom: 0.5rem;">Community</p>
+          <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.75;">I gather women in community for intentional conversations about their health and everyday wearable tech, then turn those insights into user experience (UX) research that shapes better design.</p>
+        </div>
+      </div>
+
+      <p style="font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; font-style: italic; color: var(--navy); line-height: 1.6;  margin-bottom: 2.5rem;">By combining human centered design, engineering, and emerging health technology, I close the gap between women's lived experiences and the tools meant to support them.</p>
+
+      <!-- Proof row: organizations, research, photos -->
+      <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 2.5rem; align-items: stretch;">
+        <div>
+  <p class="clients-heading" style="margin-bottom: 0.85rem;">Organizations served</p>
+
+  <div style="display: flex; flex-direction: column; gap: 0.9rem;">
+
+    <div>
+      <p style="font-size: 0.65rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--teal-muted); margin-bottom: 0.2rem;">Government and Defense</p>
+      <p style="font-size: 0.85rem; font-weight: 500; color: var(--text-primary); line-height: 1.7;">U.S. Government, U.S. Military, Homeland Security, Justice, FBI, NASA, NOAA</p>
+    </div>
+
+    <div>
+      <p style="font-size: 0.65rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--teal-muted); margin-bottom: 0.2rem;">Industry</p>
+      <p style="font-size: 0.85rem; font-weight: 500; color: var(--text-primary); line-height: 1.7;">Boeing</p>
+    </div>
+
+    <div>
+      <p style="font-size: 0.65rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--teal-muted); margin-bottom: 0.2rem;">Nonprofit</p>
+      <p style="font-size: 0.85rem; font-weight: 500; color: var(--text-primary); line-height: 1.7;">Hemophilia Federation of America</p>
+    </div>
+  </div>
+</div>
+       <div>
+  <p class="clients-heading" style="margin-bottom: 0.85rem;">Publications</p>
+
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; align-items: stretch;">
+
+    <!-- Publication box -->
+    <div style="padding: 0.75rem 1rem; background: var(--champagne-light); border-left: 3px solid var(--teal); border-radius: 0 2px 2px 0;">
       <p style="font-size: 0.78rem; font-weight: 500; color: var(--text-primary); margin-bottom: 0.25rem; line-height: 1.4;">Social Computing, Behavioral Modeling, and Prediction</p>
       <p style="font-size: 0.72rem; color: var(--slate); margin-bottom: 0.4rem;">Springer Nature · 2008</p>
       <a href="https://link.springer.com/chapter/10.1007/978-0-387-77672-9_5" target="_blank" style="font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal); text-decoration: none; border-bottom: 1px solid rgba(0,201,177,0.3); padding-bottom: 0.1rem;">View Publication &#8599;</a>
     </div>
-    <br>
-<a href="bio.html" style="display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.82rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--teal); text-decoration: none; border-bottom: 1px solid rgba(0,201,177,0.3); padding-bottom: 0.2rem;">Read Full Bio &#8599;</a>
+
+    <!-- Photo with caption -->
+    <div style="display: flex; flex-direction: column; gap: 0.6rem;">
+      <div style="flex: 1; min-height: 120px; position: relative; background: var(--navy); border-radius: 2px;">
+        <img src="Akeila-photo1.jpg" alt="Akeila S. Richter presenting on Multi-Agent Systems" style="position: absolute; top: 0.6rem; left: 0.6rem; width: calc(100% - 1.2rem); height: calc(100% - 1.2rem); object-fit: cover; object-position: center 20%; border-radius: 2px; display: block;">
+      </div>
+      <p style="font-size: 0.65rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal);">Presenting on Multi-Agent Systems</p>
+    </div>
 
   </div>
+</div>
+   </div>
+    </dialog>
 
-  <!-- Column 2: both photos stacked -->
-  <div style="display: flex; flex-direction: column; gap: 1rem;">
-    <div>
-      <div style="width: 100%; background: var(--navy); border-radius: 2px; overflow: hidden; padding: 0.75rem;">
-        <img src="Akeila-photo1.jpg" alt="Akeila S. Richter presenting on Multi-Agent Systems"
-          style="width: 100%; height: auto; display: block; border-radius: 2px;">
-      </div>
-      <p style="font-size: 0.65rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); margin-top: 0.5rem;">Presenting on Multi-Agent Systems</p>
+    <!-- SECTION NAV: My Story, previous is Services, next is Research Panel -->
+    <div class="section-nav">
+      <a href="#services" class="section-nav-link light">← &nbsp;Services</a>
+      <a href="#events" class="section-nav-link light">Join the Research Panel &nbsp;→</a>
     </div>
-    <div>
-      <div style="width: 100%; background: var(--navy); border-radius: 2px; overflow: hidden; padding: 0.75rem;">
-        <img id="photo2img" src="Akeila-photo2.jpg" alt="Akeila S. Richter"
-          style="width: 100%; height: 300px; display: block; object-fit: cover; object-position: center 15%;">
-      </div>
-      <p style="font-size: 0.65rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); margin-top: 0.5rem;">Engineer. Author. Advisor.</p>
+  </div>
+</section>
+
+<!-- SECTION 4: RESEARCH PANEL (#events), signup form and process -->
+<section class="events" id="events" aria-label="The Research Panel" style="background: var(--navy);">
+  <!-- Research Panel content -->
+<div class="section-inner">
+
+  <!-- Heading and editorial image -->
+  <div style="margin-bottom: 3rem;">
+    <p class="section-label" style="color: var(--teal);">The Research Panel</p>
+    <h2 class="section-heading" style="color: #fff;">Making Digital Health Clear and Beneficial for <em>Underserved Women</em></h2>
+    <p style="color: rgba(255,255,255,0.6); line-height: 1.85; margin-bottom: 2.5rem;">Get invited to provide candid feedback or evaluate health, wellness, and lifestyle topics and technology by responding below.</p>
+
+    <!-- Editorial pause image -->
+    <div style="width: 50%; margin: 0 auto 2.5rem; aspect-ratio: 16/9; border-radius: 2px; overflow: hidden;">
+      <img src="kr-event-02.jpg" alt="KR Events gathering" style="width: 100%; height: 100%; object-fit: cover; display: block; transform: scaleX(-1);">
     </div>
+  </div>
+
+  <!-- Panel signup form -->
+  <div style="margin-bottom: 4rem; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1); border-radius: 4px; padding: 2rem;">
+    <p style="font-size: 0.95rem; color: #fff; line-height: 1.8; margin-bottom: 1.5rem;">Join the panel discussion on research informed usability testing and product strategy to make consumer health and wellness apps and devices engaging, trustworthy, and attuned to the needs of women who remain underserved.</p>
+
+    <div class="panel-form-row" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+      <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+        <label style="font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.5);">First Name</label>
+        <input type="text" placeholder="You" autocomplete="given-name"
+          style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 4px; color: rgba(255,255,255,0.85); font-family: 'Inter', sans-serif; font-size: 0.88rem; padding: 0.75rem 1rem; outline: none; width: 100%;">
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+        <label style="font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.5);">Email Address</label>
+        <input type="email" placeholder="You@example.com" autocomplete="email"
+          style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 4px; color: rgba(255,255,255,0.85); font-family: 'Inter', sans-serif; font-size: 0.88rem; padding: 0.75rem 1rem; outline: none; width: 100%;">
+      </div>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 0.4rem; margin-bottom: 1rem;">
+      <label style="font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.5);">Age Range</label>
+      <select style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 4px; color: rgba(255,255,255,0.85); font-family: 'Inter', sans-serif; font-size: 0.88rem; padding: 0.75rem 1rem; outline: none; width: 100%; -webkit-appearance: none; cursor: pointer;">
+        <option value="" disabled selected style="background: var(--navy);">Select your age range</option>
+        <option value="25-34" style="background: var(--navy);">25–34</option>
+        <option value="35-44" style="background: var(--navy);">35–44</option>
+        <option value="45-54" style="background: var(--navy);">45–54</option>
+      </select>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 1.25rem;">
+      <p style="font-size: 0.82rem; color: #fff; line-height: 1.5;">Which health and wellness apps or devices do you use most often?</p>
+      <label style="display: flex; align-items: center; gap: 0.75rem; font-size: 0.85rem; color: rgba(255,255,255,0.7); cursor: pointer;">
+        <input type="checkbox" style="width: 16px; height: 16px; accent-color: var(--teal); cursor: pointer; flex-shrink: 0;">
+        Cycle, fertility, or pregnancy tracking apps
+      </label>
+      <label style="display: flex; align-items: center; gap: 0.75rem; font-size: 0.85rem; color: rgba(255,255,255,0.7); cursor: pointer;">
+        <input type="checkbox" style="width: 16px; height: 16px; accent-color: var(--teal); cursor: pointer; flex-shrink: 0;">
+        Fitness, sleep, or nutrition trackers
+      </label>
+      <label style="display: flex; align-items: center; gap: 0.75rem; font-size: 0.85rem; color: rgba(255,255,255,0.7); cursor: pointer;">
+        <input type="checkbox" style="width: 16px; height: 16px; accent-color: var(--teal); cursor: pointer; flex-shrink: 0;">
+        Mental health or mindfulness apps
+      </label>
+<label style="display: flex; align-items: center; gap: 0.75rem; font-size: 0.85rem; color: rgba(255,255,255,0.7); cursor: pointer;">
+        <input type="checkbox" style="width: 16px; height: 16px; accent-color: var(--teal); cursor: pointer; flex-shrink: 0;">
+        Hormone tracking apps
+      </label>
+      <label style="display: flex; align-items: center; gap: 0.75rem; font-size: 0.85rem; color: rgba(255,255,255,0.7); cursor: pointer;">
+        <input type="checkbox" style="width: 16px; height: 16px; accent-color: var(--teal); cursor: pointer; flex-shrink: 0;">
+        Smart Watch or Smart Ring
+      </label>
+      <label style="display: flex; align-items: center; gap: 0.75rem; font-size: 0.85rem; color: rgba(255,255,255,0.7); cursor: pointer;">
+        <input type="checkbox" style="width: 16px; height: 16px; accent-color: var(--teal); cursor: pointer; flex-shrink: 0;">
+        None right now
+      </label>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 0.4rem; margin-bottom: 1.5rem;">
+      <label style="font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.5);">What issues would you like to see improved in current health and wellness apps or devices? <span style="font-weight: 400; opacity: 0.6;">(Optional)</span></label>
+      <textarea rows="3" placeholder="e.g., Confusing terms, cluttered screens, irrelevant data or insights..."
+        style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 4px; color: rgba(255,255,255,0.85); font-family: 'Inter', sans-serif; font-size: 0.88rem; padding: 0.75rem 1rem; outline: none; width: 100%; resize: vertical; min-height: 80px;"></textarea>
+    </div>
+
+    <button type="button" onclick="handlePanelSubmit(this)"
+      style="background: var(--teal); color: var(--navy); font-family: 'Inter', sans-serif; font-size: 0.82rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.9rem 2rem; border: none; border-radius: 2px; cursor: pointer; transition: background 0.2s;">
+      Join the Panel
+    </button>
+
+    <p style="font-size: 0.75rem; color: rgba(255,255,255,0.3); margin-top: 1rem; line-height: 1.6;">Your information remains 100% private and is used only to match you with suitable research studies.</p>
+  </div>
+
+   <!-- The process -->
+  <div style="margin-bottom: 3rem;">
+    <p style="font-size: 0.68rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--teal); margin-bottom: 0.75rem;">The process</p>
+    <h3 style="font-family: 'Cormorant Garamond', serif; font-size: 1.75rem; font-weight: 300; color: #fff; line-height: 1.3; margin-bottom: 2rem;">Every design decision starts with a <em style="color: var(--teal); font-style: italic;">real conversation with you.</em></h3>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1.5rem;">
+      <div style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-top: 2px solid var(--teal); border-radius: 2px; padding: 2rem;">
+        <p style="font-size: 0.65rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--teal); margin-bottom: 0.75rem;">Gather</p>
+        <p style="font-size: 0.95rem; color: rgba(255,255,255,0.85); font-weight: 500; margin-bottom: 0.6rem;">Focused dialogue</p>
+        <p style="font-size: 0.82rem; color: rgba(255,255,255,0.45); line-height: 1.7;">I moderate small group discussions with underserved women to surface the modern experience of navigating health information.</p>
+      </div>
+      <div style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-top: 2px solid var(--teal); border-radius: 2px; padding: 2rem;">
+        <p style="font-size: 0.65rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--teal); margin-bottom: 0.75rem;">Discover</p>
+        <p style="font-size: 0.95rem; color: rgba(255,255,255,0.85); font-weight: 500; margin-bottom: 0.6rem;">Research and shared understanding</p>
+        <p style="font-size: 0.82rem; color: rgba(255,255,255,0.45); line-height: 1.7;">Interviews, surveys, observations, and mind maps capture your words and actions, synthesizing your input into a shared understanding.</p>
+      </div>
+      <div style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-top: 2px solid var(--teal); border-radius: 2px; padding: 2rem;">
+        <p style="font-size: 0.65rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--teal); margin-bottom: 0.75rem;">Build</p>
+        <p style="font-size: 0.95rem; color: rgba(255,255,255,0.85); font-weight: 500; margin-bottom: 0.6rem;">Design from insight</p>
+        <p style="font-size: 0.82rem; color: rgba(255,255,255,0.45); line-height: 1.7;">Every design decision is grounded in what participating women say and shaped by a technical design process that includes engineering sprints and usability testing.</p>
+      </div>
+    </div>
+
+    <!-- Quote now sits AFTER the grid, so it spans the full width -->
+    <p class="process-quote" style="font-family: 'Cormorant Garamond', serif; font-size: 1rem; font-weight: 300; font-style: italic; color: var(--champagne); line-height: 1.6; width: 100%; max-width: none; margin: 2.5rem 0 0; text-align: center;">A deliberate methodology turns conversations into patterns, uncovering precise insights into women's needs in health tech.</p>
+  </div>
+
+  <!-- SECTION NAV: Research Panel, previous is My Story, next is Contact -->
+  <div class="section-nav dark">
+    <a href="#about" class="section-nav-link dark-link">← &nbsp;My Story</a>
+    <a href="#contact" class="section-nav-link dark-link">Contact &nbsp;→</a>
   </div>
 
 </div>
-
-    <div class="section-nav">
-      <a href="#building" class="section-nav-link light">← &nbsp;Building</a>
-      <a href="#events" class="section-nav-link light">Gatherings &nbsp;→</a>
-    </div>
-  </div>
 </section>
 
-<!-- EVENTS -->
-<section class="events" id="events" aria-label="Building Methodology" style="background: var(--navy);">
-  <div class="section-inner">
-
-    <!-- Heading and KR Events photo side by side -->
-    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; margin-bottom: 3rem;">
-      <div>
-        <p class="section-label" style="color: var(--teal);">Gatherings</p>
-        <h2 class="section-heading" style="color: #fff;">Discovery in community,<br>building toward <em>Huddle</em></h2>
-        <p style="color: rgba(255,255,255,0.6); line-height: 1.85; margin-bottom: 1.25rem;"><em>Huddle</em> is an aligned collective of engineers, designers, and consultants who transform women's health knowledge into high-quality health-tech products. <br>We begin with the ritual of <em>gathering</em> and listening to the right people in the right setting to foster honest conversations.</p>
-      </div>
-      <div style="padding-top: 0.5rem;">
-        <div style="width: 100%; aspect-ratio: 4/3; border-radius: 2px; overflow: hidden;">
-          <img src="akeila-about.jpg" alt="KR Events gathering" style="width: 100%; height: 100%; object-fit: cover; display: block;">
-        </div>
-      </div>
-    </div>
-
-    <!-- Body copy with community photo as editorial pause -->
-    <div>
-  <p class="clients-heading" style="margin-bottom: 0.85rem;">Building Methodology</p>    
-  <p style="color: rgba(255,255,255,0.6); line-height: 1.85; margin-bottom: 2rem;">Each gathering is an episode of discovery. Focused conversation, a collaborative session, a shared meal, and the kind of candor and ideas that surface only in the rooms we're building.<br>
-<br>Through deliberate methodology, conversations are documented by visual and written note-taking. Patterns emerge. A shared understanding forms, and that understanding becomes the foundation of every design decision.<br> <br>Together, we define what matters.</p>
-    </div>
-<!-- Gallery relabelled as Gatherings -->
-    <div>
-      <div class="kr-gallery" id="krGallery">
-        <div class="kr-featured">
-          <img id="krFeatured" src="kr-event-02.jpg" alt="KR Events gathering" style="transform: scaleX(-1);">
-        </div>
-        <div class="kr-thumbs" id="krThumbs">
-          <div class="kr-thumb active" data-index="0"><img src="kr-event-02.jpg" alt="Gathering 1" style="transform: scaleX(-1);"></div>
-          <div class="kr-thumb" data-index="1"><img src="kr-event-01.png" alt="Gathering 2"></div>
-          <div class="kr-thumb" data-index="2"><img src="kr-event-03.jpg" alt="Gathering 3"></div>
-        </div>
-      </div>
-      <div class="kr-nav">
-        <div class="kr-nav-arrows">
-          <button class="kr-arrow" id="krPrev">&#8592;</button>
-          <button class="kr-arrow" id="krNext">&#8594;</button>
-        </div>
-        <div class="kr-counter" id="krCounter">1 / 3</div>
-      </div>
-    <!-- Community photo centered as editorial pause -->
-<br>
-  <p style="color: rgba(255,255,255,0.6); line-height: 1.85; margin-bottom: 1.25rem;">I call on my experience designing events that bring people together with intention, applying it directly to the work of building toward <em>Huddle</em>.</p><br>
-    <div style="width: 100%; aspect-ratio: 16/9; border-radius: 2px; overflow: hidden; margin: 0 0 2rem 0;">
-      <img src="akeila-community.jpg" alt="Community gathering" style="width: 100%; height: 100%; object-fit: cover; display: block;">
-    </div>
-
-    <div>
-      <p style="color: rgba(255,255,255,0.6); line-height: 1.85; margin-bottom: 2.5rem;">This approach is grounded in structured collaboration and advocacy in practice, listening, defining with clarity, and building the outcome that intentionally reflects the lives and needs of the people it is designed to serve. <br>
-<br>Currently, I am excited to focus on a Calm Technology project to create a beautiful, integrated software-and-hardware design for everyday wear and for improved insight into our hormones.</p>
-
-      <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.06); margin-bottom: 3rem;">
-        <div style="background: var(--navy); padding: 1.5rem;">
-          <p style="font-size: 0.65rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--teal); margin-bottom: 0.5rem;">Gather</p>
-          <p style="font-size: 0.85rem; color: rgba(255,255,255,0.7); font-weight: 500; margin-bottom: 0.4rem;">Focused conversations</p>
-          <p style="font-size: 0.8rem; color: rgba(255,255,255,0.4); line-height: 1.65;">Bringing millennial women together to surface the real experience of navigating health information.</p>
-        </div>
-        <div style="background: var(--navy); padding: 1.5rem;">
-          <p style="font-size: 0.65rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--teal); margin-bottom: 0.5rem;">Discover</p>
-          <p style="font-size: 0.85rem; color: rgba(255,255,255,0.7); font-weight: 500; margin-bottom: 0.4rem;">Shared understanding</p>
-          <p style="font-size: 0.8rem; color: rgba(255,255,255,0.4); line-height: 1.65;">Visual and written note-taking transforms conversation into patterns, and patterns into insight.</p>
-        </div>
-        <div style="background: var(--navy); padding: 1.5rem;">
-          <p style="font-size: 0.65rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--teal); margin-bottom: 0.5rem;">Build</p>
-          <p style="font-size: 0.85rem; color: rgba(255,255,255,0.7); font-weight: 500; margin-bottom: 0.4rem;">Design from insight</p>
-          <p style="font-size: 0.8rem; color: rgba(255,255,255,0.4); line-height: 1.65;">Design sprints and usability testing grounded in what is actually heard, not assumed.</p>
-        </div>
-      </div>
-    </div>
-
-    
-    </div>
-
-    <div class="section-nav dark">
-      <a href="#about" class="section-nav-link dark-link">← &nbsp;My Story</a>
-      <a href="#contact" class="section-nav-link dark-link">Connect &nbsp;→</a>
-    </div>
-
-  </div>
-</section>
+<!-- SECTION 5: CONTACT (#contact), form and consulting CTA -->
 <section class="contact" id="contact" aria-label="Contact">
   <div class="section-inner" style="padding-top: 4rem; padding-bottom: 5rem;">
     <div class="contact-layout">
       <div>
         <p class="section-label">Contact</p>
-        <h2 class="section-heading">Get in touch</h2>
-        <p class="contact-intro">Reach out and let's explore the shared conviction that people deserve better access to their own health information.</p>
+        <h2 class="section-heading">Let's build together</h2>
+        <p class="contact-intro">Reach out and let's explore the shared conviction that underserved women deserve better access to their own health information.</p>
       </div>
 
       <div>
@@ -1563,14 +1663,15 @@ I'm building the bridge to make our data and health work for us.
       <div style="display: grid; grid-template-columns: 1fr auto; gap: 2rem; align-items: center;">
         <div>
           <p style="font-size: 0.68rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--teal); margin-bottom: 0.4rem;">Available for consulting</p>
-          <p style="font-size: 0.88rem; color: rgba(255,255,255,0.6); line-height: 1.7;">Available for select engagements in systems engineering, technology transformation, program oversight, and product strategy. Contact me to schedule a call.</p>
+          <p style="font-size: 0.88rem; color: rgba(255,255,255,0.6); line-height: 1.7;">Available for select engagements in systems engineering, technology transformation, program oversight, and product strategy. If my background applies to your challenge, reach out.</p>
         </div>
         <a href="https://www.linkedin.com/in/akeilarichter" target="_blank" style="white-space: nowrap; display: inline-block; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--navy); background: var(--teal); padding: 0.75rem 1.5rem; border-radius: 2px; text-decoration: none; transition: background 0.2s;">Connect on LinkedIn</a>
       </div>
     </div>
 
+    <!-- SECTION NAV: Contact, previous is Research Panel, then back to top -->
     <div class="section-nav dark" style="margin-top: 2rem;">
-      <a href="#events" class="section-nav-link dark-link">← &nbsp;Gatherings</a>
+      <a href="#events" class="section-nav-link dark-link">← &nbsp;Join the Research Panel</a>
       <a href="#" class="section-nav-link dark-link" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top &nbsp;↑</a>
     </div>
 
@@ -1584,10 +1685,17 @@ I'm building the bridge to make our data and health work for us.
 </footer>
 
 <script>
+// Closes the mobile menu overlay
+function closeMobileMenu() { document.getElementById('mobileMenu').classList.remove('open'); }
+
 // Gallery
 (function() {
   const photos = [
-    'kr-event-02.jpg','kr-event-01.png','Akeila-photo3.jpg'
+    'kr-event-01.jpg','kr-event-02.jpg','kr-event-03.jpg','kr-event-04.jpg',
+    'kr-event-05.jpg','kr-event-06.jpg','kr-event-07.jpg','kr-event-08.jpg',
+    'kr-event-09.jpg','kr-event-10.jpg','kr-event-11.jpg','kr-event-12.jpg',
+    'kr-event-13.jpg','kr-event-14.jpg','kr-event-15.jpg','kr-event-16.jpg',
+    'kr-event-17.jpg'
   ];
   const featured = document.getElementById('krFeatured');
   const thumbsContainer = document.getElementById('krThumbs');
@@ -1654,31 +1762,22 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   });
 });
 
-// Mobile menu
-function closeMobileMenu() {
-  document.getElementById('mobileMenu').style.display = 'none';
-  document.body.style.overflow = '';
-}
-const menuBtn = document.getElementById('mobileMenuBtn');
-const closeBtn = document.getElementById('mobileMenuClose');
-const mobileMenu = document.getElementById('mobileMenu');
-if (menuBtn) {
-  menuBtn.addEventListener('click', () => {
-    mobileMenu.style.display = 'flex';
-    document.body.style.overflow = 'hidden';
-  });
-}
-if (closeBtn) {
-  closeBtn.addEventListener('click', closeMobileMenu);
-}
-
 // Nav scroll
 const nav = document.querySelector('nav');
 window.addEventListener('scroll', () => {
   nav.style.background = window.scrollY > 80 ? 'rgba(13,27,42,0.97)' : 'rgba(13,27,42,0.92)';
 });
+function handlePanelSubmit(btn) {
+  btn.textContent = "You're on the list ✓";
+  btn.style.background = '#00b09a';
+  btn.disabled = true;
+}
+// Professional Bio pop up
+const bioModal = document.getElementById('bioModal');
+function openBio() { bioModal.showModal(); document.body.style.overflow = 'hidden'; }
+function closeBio() { bioModal.close(); }
+bioModal.addEventListener('close', () => { document.body.style.overflow = ''; });
+bioModal.addEventListener('click', e => { if (e.target === bioModal) closeBio(); });
 </script>
-
-
 </body>
 </html>
