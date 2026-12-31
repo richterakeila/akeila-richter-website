@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>RSVP | Akeila Richter</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #0D1B2A;
+    --navy-mid: #152438;
+    --champagne: #E8D5B0;
+    --teal: #00C9B1;
+    --teal-muted: #00A896;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #fff;
+    background: var(--navy);
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap { max-width: 640px; margin: 0 auto; padding: 4rem 1.25rem 3rem; }
+
+  .brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    color: var(--champagne);
+    letter-spacing: 0.03em;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 2.5rem;
+  }
+
+  .label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 0.75rem;
+  }
+
+  h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 6vw, 2.75rem);
+    font-weight: 300;
+    line-height: 1.15;
+    margin-bottom: 1rem;
+  }
+
+  h1 em { color: var(--teal); font-style: italic; }
+
+  .details {
+    color: rgba(255,255,255,0.65);
+    font-size: 0.95rem;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+  }
+
+  .details strong { color: #fff; font-weight: 500; }
+
+  form, .thanks {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 4px;
+    padding: 2rem;
+  }
+
+  .field { display: flex; flex-direction: column; gap: 0.4rem; margin-bottom: 1.25rem; }
+
+  label, legend {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.55);
+  }
+
+  input[type="text"], input[type="tel"], input[type="email"], select, textarea {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.14);
+    border-radius: 4px;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    padding: 0.8rem 1rem;
+    outline: none;
+    width: 100%;
+  }
+
+  input:focus, select:focus, textarea:focus { border-color: var(--teal); }
+  select option { background: var(--navy); }
+  textarea { resize: vertical; min-height: 80px; }
+
+  fieldset { border: 0; margin-bottom: 1.25rem; }
+  .choices { display: flex; gap: 0.75rem; margin-top: 0.5rem; }
+
+  .choice {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.8rem 1rem;
+    border: 1px solid rgba(255,255,255,0.14);
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+    color: #fff;
+  }
+
+  .choice input { accent-color: var(--teal); }
+  .choice:has(input:checked) { border-color: var(--teal); background: rgba(0,201,177,0.1); }
+
+  button {
+    background: var(--teal);
+    color: var(--navy);
+    font-family: 'Inter', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.95rem 2rem;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    width: 100%;
+  }
+
+  button:disabled { opacity: 0.6; cursor: default; }
+
+  .note { font-size: 0.78rem; color: rgba(255,255,255,0.4); margin-top: 1rem; }
+  .error { color: #ffb4a8; font-size: 0.85rem; margin-top: 0.75rem; display: none; }
+  .thanks { display: none; text-align: center; }
+  .thanks h2 { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 1.9rem; margin-bottom: 0.5rem; }
+  .thanks p { color: rgba(255,255,255,0.7); }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <a class="brand" href="/">Akeila Richter</a>
+
+  <!-- EVENT DETAILS: replace the bracketed text -->
+  <p class="label">You are invited</p>
+<h1>Dialogue, Glamour, and Dining:<br><em>Recovering Women's Health in the Modern Digital World</em></h1>
+  <p class="details">
+    <strong>Saturday, January 9th, 2027, 6:00PM</strong><br>
+    Oyamel Cocina Mexicana Restaurant <br> 401 7th Street NW, Washington, DC<br>
+  </p>
+
+  <!-- RSVP FORM: Netlify detects it at deploy time -->
+  <form name="rsvp" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" id="rsvpForm">
+    <input type="hidden" name="form-name" value="rsvp">
+    <p class="hidden"><label>Leave this empty: <input name="bot-field"></label></p>
+
+    <div class="field">
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="name" autocomplete="name" required>
+    </div>
+
+    <div class="field">
+      <label for="contact">Mobile number or email</label>
+      <input type="text" id="contact" name="contact" autocomplete="tel" required>
+    </div>
+
+    <fieldset>
+      <legend>Will you attend?</legend>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="attending" value="Yes" required> Yes, I will be there</label>
+        <label class="choice"><input type="radio" name="attending" value="No"> Sorry, I cannot make it</label>
+      </div>
+    </fieldset>
+
+    <div class="field" id="guestField">
+      <label for="guests">Number attending, including you</label>
+      <select id="guests" name="guests">
+        <option value="1">1</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="notes">Specific needs or a note for me <span style="font-weight:400; opacity:0.6; text-transform:none; letter-spacing:0;">(optional)</span></label>
+      <textarea id="notes" name="notes"></textarea>
+    </div>
+
+    <button type="submit" id="rsvpBtn">Send my RSVP</button>
+    <p class="error" id="rsvpError">Something went wrong. Please try again, or reply to my text.</p>
+    <p class="note">Your reply goes only to me and is used only to plan this event.</p>
+  </form>
+
+  <div class="thanks" id="rsvpThanks" role="status">
+    <h2>Thank you</h2>
+    <p id="thanksMsg">Your RSVP is in. I can't wait to see you.</p>
+  </div>
+
+</div>
+
+<script>
+  var form = document.getElementById('rsvpForm');
+  var thanks = document.getElementById('rsvpThanks');
+  var guestField = document.getElementById('guestField');
+
+  // Hide the guest count when someone declines
+  form.addEventListener('change', function () {
+    var v = form.querySelector('input[name="attending"]:checked');
+    guestField.style.display = (v && v.value === 'No') ? 'none' : 'flex';
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var btn = document.getElementById('rsvpBtn');
+    var err = document.getElementById('rsvpError');
+    err.style.display = 'none';
+    btn.disabled = true;
+    btn.textContent = 'Sending...';
+
+    fetch('/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams(new FormData(form)).toString()
+    }).then(function (r) {
+      if (!r.ok) throw new Error('bad response');
+      var declined = form.querySelector('input[name="attending"]:checked').value === 'No';
+      document.getElementById('thanksMsg').textContent = declined
+        ? 'Thank you for letting me know. You will be missed.'
+        : 'Your RSVP is in. I can't wait to see you.';
+      form.style.display = 'none';
+      thanks.style.display = 'block';
+    }).catch(function () {
+      btn.disabled = false;
+      btn.textContent = 'Send my RSVP';
+      err.style.display = 'block';
+    });
+  });
+</script>
+</body>
+</html>
